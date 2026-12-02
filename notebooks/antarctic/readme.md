@@ -62,9 +62,6 @@ them as `is_ice_cover = TRUE` and treats them separately in warming analysis.
 **Drift** (currents/plastic, they/them) — Southern Ocean and ACC analysis.
 Antarctic SST data will be Drift's primary environmental layer.
 
-## eXXpedition connection
 
-This dataset was added to support potential collaboration with
-[eXXpedition](https://exxpedition.com), whose Antarctic voyages collect
-microplastics field samples in ice, air, and sea across the Drake Passage and
-Antarctic Peninsula — exactly the region this pipeline covers.
+
+
