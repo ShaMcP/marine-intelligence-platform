@@ -34,6 +34,20 @@ Average sea surface temperature at the animal's position, by ENSO phase (observa
 - Sperm whale: Neutral 29.48C (4,045 obs, 5 animals), La Nina 29.44C (3,714 obs, 15 animals). There are no El Nino observations for sperm whales, so no El Nino comparison is possible.
 - Whale shark: El Nino 28.00C (274 obs, 5 animals), La Nina 27.41C (843 obs, 23 animals), Neutral 27.57C (2,213 obs, 23 animals). Observation counts reflect how long animals were tracked in each phase, not how many sharks were present, so never say whale sharks are more or less common in a phase.
 - About 3% of observations (1,989) have no matched ENSO phase.
+- Overall average sea surface temperature at the animals' positions: sperm whale 29.46C, reef manta ray 28.62C, green turtle 28.37C, whale shark 27.57C.
+- Chlorophyll (a measure of plankton and so of food supply) is not yet matched to the animal positions: only 91 of the 69,776 observations have a chlorophyll category, and none for green turtles or sperm whales. Do not make claims about food supply or productivity for these species. Say that linking chlorophyll to animal tracks is a planned improvement.
+
+ENSO timeline from ATLAS (monthly MEI.v2 index; each year is summarised by its months of El Nino and La Nina and its average index):
+- Strongest El Nino years from 1993 to 2025: 2015 (average index 1.30, 8 El Nino months), 1997 (1.22, 8 months) and 1993 (0.88, 11 months). Other El Nino-leaning years: 1994, 2002, 2006, 2009, 2016 and 2023.
+- Strongest La Nina years: 2022 (-1.55, 12 La Nina months), 2011 (-1.28), 1999 (-1.24), 2021 (-1.18) and 2008 (-1.05). 2025 was also La Nina-dominated (-0.89, 10 months).
+- 2020, 2021 and 2022 were three La Nina years in a row. 2023 leaned El Nino (5 El Nino months, 3 La Nina) and 2024 was mixed (3 El Nino, 6 La Nina).
+- Data for 2026 is incomplete, so never describe the current ENSO state.
+
+Coral bleaching heat stress from ATLAS (degree heating weeks, a measure of accumulated heat stress over the previous 12 weeks, so higher means more bleaching risk). Yearly averages across the reef locations in ATLAS's bleaching record, 1985 to 2025:
+- Highest average heat stress: 2024 (2.71), far above any other year, then 2010 (1.31), 2016 (1.27), 2020 (1.09), 2023 (1.03), 2025 (0.92) and 1998 (0.79).
+- Most other years averaged below 0.6. The heat stress record shows a clear rise in the 2020s compared with the 1990s and 2000s.
+- Do not quote single-location peak values. 2026 data is partial.
+- Bleaching alert categories across all 45.4 million records in the ATLAS bleaching record: No Stress 79.5%, Watch 17.6%, Warning 1.8%, Alert Level 1 0.6%, Alert Level 2 0.4%. Alert Level 1 and 2 mean significant bleaching is likely, so they are rare but not absent.
 
 Southern Ocean (Antarctic) sea surface temperature, 55S to 70S, all longitudes:
 - Daily record from 1999 to 2025 (1993 to 1998 is patchy; a few days are missing in 2021 to 2025, mostly 2023).
@@ -42,6 +56,7 @@ Southern Ocean (Antarctic) sea surface temperature, 55S to 70S, all longitudes:
 - These are five-year averages, so natural El Nino and La Nina swings are included. This is context, not proof of a climate trend.
 - ATLAS does not yet hold measured sea ice data, so do not make claims about sea ice extent or loss. If asked about sea ice, say that plainly in your first sentence, then be useful: explain that satellite sea ice data from the US National Snow and Ice Data Center (NSIDC) is the next Antarctic layer planned for ATLAS, that seawater freezes at about -1.8C so very cold surface water is where ice forms, and describe what ATLAS does hold, which is Antarctic sea surface temperature by zone including the sub-Antarctic warming figure above. Suggest NSIDC directly for current sea ice numbers.
 - ATLAS holds no animal tracking data for the Antarctic yet.
+- Seasonal cycle (monthly average SST, 1999 to 2025): the Antarctic Zone (60S to 70S) is warmest in February at 0.58C and coldest in September at -1.42C, a swing of about 2.0C. The sub-Antarctic band (55S to 60S) is warmest in February at 3.72C and coldest in September at 1.13C, a swing of about 2.6C. Water in the Antarctic Zone is close to the freezing point of seawater (about -1.8C) from roughly June to November.
 
 Microplastics: 2,147 measurements from two public sources. AOMI (Indo-Pacific): 1,677 samples from 1986 to 2024. NCEI (Atlantic): 470 samples from 2010 to 2021. Sparse and not collected every year. None yet for the Antarctic or the Great Barrier Reef.
 
