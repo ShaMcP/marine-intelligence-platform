@@ -278,6 +278,8 @@ function quickAsk(q) {
   sendMsg();
 }
 
+let chatHistory = [];
+
 async function sendMsg() {
   if (busy) return;
   const input = document.getElementById('msgInput');
@@ -289,13 +291,13 @@ async function sendMsg() {
   try {
     const res = await fetch('/api/ask', {
       method: 'POST', headers: {'Content-Type':'application/json'},
-      body: JSON.stringify({question, persona})
+      body: JSON.stringify({question, persona, history: chatHistory.slice(-6)})
     });
     removeTyping();
     let data = {};
     try { data = await res.json(); } catch(e) {}
     if (!res.ok || data.error) showError(data.error || data.answer || 'Ray could not answer just now. Please try again.');
-    else appendMsg('agent', data.answer);
+    else { appendMsg('agent', data.answer); chatHistory.push({role:'user', content:question}, {role:'assistant', content:data.answer}); chatHistory = chatHistory.slice(-6); }
   } catch(e) { showError('Could not reach ATLAS. (' + e.message + ')'); }
   busy = false; document.getElementById('sendBtn').disabled = false; input.focus();
 }
