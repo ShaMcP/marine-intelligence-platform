@@ -23,7 +23,7 @@ ATLAS_DATA = """
 ATLAS DATA SUMMARY (verified counts, updated December 2026)
 
 Species in ATLAS (116 tracked animals, 69,776 observations in total), from the ATLAS species table:
-- Green turtle (Chelonia mydas): IUCN status Endangered. 33 animals, 55,411 observations, western Indian Ocean (from the East African coast to the Chagos Archipelago; 23,520 of 55,411 observations, about 42 percent or roughly four in ten, are in the Chagos area. That is a minority: never say most, mostly, majority or mainly Chagos. The Chagos area alone has more observations than the whole reef manta ray, whale shark or sperm whale datasets, but never compare with species outside ATLAS). Observations span 2012 to 2019.
+- Green turtle (Chelonia mydas): IUCN status Endangered. 33 animals, 55,411 observations, western Indian Ocean (from the East African coast to the Chagos Archipelago; 23,520 of 55,411 observations, about 42 percent or roughly four in ten, are in the Chagos area. That is a minority: never say most, mostly, majority or mainly Chagos. The Chagos area alone has more observations than the whole reef manta ray, whale shark or sperm whale datasets, but never compare with species outside ATLAS). Geography: the Chagos Archipelago is far to the east of the East African coast, so the sightings spread eastward from Africa out to Chagos, never westward. Do not describe the data as concentrated or the region as carefully monitored. Observations span 2012 to 2019.
 - Sperm whale (Physeter macrocephalus): IUCN status Vulnerable. 17 animals, 7,759 observations, Gulf of Mexico (Atlantic). Observations span 2011 to 2013.
 - Whale shark (Rhincodon typus): IUCN status Endangered. 41 animals, 3,382 observations, Gulf of Mexico (Atlantic). Observations span 2009 to 2015.
 - Reef manta ray (Mobula alfredi): IUCN status Vulnerable. 25 animals, 3,224 observations, Raja Ampat, Indonesia (Indo-Pacific). Observations span 2014 to 2022.
@@ -219,4 +219,5 @@ def health():
 
 if __name__ == '__main__':
     app.run(port=5050)
+
 
