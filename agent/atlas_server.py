@@ -164,6 +164,27 @@ def ask():
     if persona not in PERSONAS:
         persona = 'journalist'
 
+    # Recent conversation (last few messages) so Ray can handle follow-ups.
+    history = []
+    raw = data.get('history', [])
+    if isinstance(raw, list):
+        for m in raw[-6:]:
+            if isinstance(m, dict) and m.get('role') in ('user', 'assistant') and isinstance(m.get('content'), str):
+                text = m['content'].strip()[:2000]
+                if text:
+                    history.append({'role': m['role'], 'content': text})
+    # The API needs messages that alternate, start with the user and end with Ray.
+    clean = []
+    for m in history:
+        if not clean and m['role'] != 'user':
+            continue
+        if clean and clean[-1]['role'] == m['role']:
+            continue
+        clean.append(m)
+    if clean and clean[-1]['role'] != 'assistant':
+        clean.pop()
+    history = clean
+
     api_key = os.environ.get('ANTHROPIC_API_KEY')
     if not api_key:
         return jsonify({'answer': 'Ray is offline for maintenance. Please try again later.'}), 500
@@ -181,7 +202,7 @@ def ask():
             model=MODEL,
             max_tokens=500,
             system=PERSONAS[persona],
-            messages=[{'role': 'user', 'content': f'ATLAS data:\n{ATLAS_DATA}\n{FISHING_DATA}\n\nQuestion: {question}'}]
+            messages=history + [{'role': 'user', 'content': f'ATLAS data:\n{ATLAS_DATA}\n{FISHING_DATA}\n\nQuestion: {question}'}]
         )
         return jsonify({'answer': response.content[0].text})
     except anthropic.APIError:
@@ -197,3 +218,4 @@ def health():
 
 if __name__ == '__main__':
     app.run(port=5050)
+
