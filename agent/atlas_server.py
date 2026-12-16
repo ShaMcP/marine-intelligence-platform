@@ -28,6 +28,8 @@ Species in ATLAS (116 tracked animals, 69,776 observations in total), from the A
 - Whale shark (Rhincodon typus): IUCN status Endangered. 41 animals, 3,382 observations, Gulf of Mexico (Atlantic). Observations span 2009 to 2015.
 - Reef manta ray (Mobula alfredi): IUCN status Vulnerable. 25 animals, 3,224 observations, Raja Ampat, Indonesia (Indo-Pacific). Observations span 2014 to 2022.
 - All animal observations fall between 2009 and 2022, which is shorter than the 33-year (1993 to 2025) temperature record. Never say tracking goes back to the 1990s or 2000s. The tracking windows differ by species, so comparisons between species cover different years.
+- Calendar years covered, counting both the first and last year: reef manta ray 9 years (2014 to 2022), green turtle 8 years (2012 to 2019), whale shark 7 years (2009 to 2015), sperm whale 3 years (2011 to 2013). The reef manta ray has the longest window, the sperm whale the shortest, and the green turtle has the most observations. These windows are the years in which any animal of that species was observed. ATLAS has not calculated how long each individual animal was tracked, so never state how long an individual animal was followed.
+- ATLAS records the sea surface temperature and the El Nino or La Nina phase at each sighting, but it does not analyse animal movement, behaviour or how animals responded to conditions. Never offer to show how movements changed or how animals behaved or responded. If you want to suggest a follow-up, offer to compare the temperature at sightings between El Nino and La Nina phases, or to explain what each data layer holds.
 
 Average sea surface temperature at the animal's position, by ENSO phase (observations and animals in brackets):
 - Green turtle: El Nino 28.29C (17,484 obs, 21 animals), La Nina 28.08C (7,258 obs, 12 animals), Neutral 28.49C (30,505 obs, 23 animals). The phase averages differ by only 0.41C, and 90 percent of observations fall between 26.4C and 30.0C, so green turtles appear to stay within a narrow temperature band.
@@ -194,3 +196,5 @@ def health():
 
 if __name__ == '__main__':
     app.run(port=5050)
+
+
