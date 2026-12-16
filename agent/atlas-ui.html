@@ -47,4 +47,258 @@ body::after {
 .logo-orb {
   width: 46px; height: 46px; border-radius: 50%;
   background: radial-gradient(circle at 32% 28%, #0f4468 0%, #06233f 55%, #031326 100%);
-  border: 1.5px solid
+  border: 1.5px solid rgba(0,200,224,0.65);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 16px rgba(0,200,224,0.4), inset 0 0 10px rgba(0,200,224,0.15); flex-shrink: 0;
+}
+.logo-text h1 {
+  font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; font-weight: 700;
+  color: var(--current); letter-spacing: 0.1em; text-shadow: 0 0 20px rgba(0,200,224,0.5);
+  display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap;
+}
+.atlas-full { font-size: 0.65rem; font-weight: 400; color: var(--mist); letter-spacing: 0.03em; text-shadow: none; }
+.logo-text p { font-size: 0.72rem; color: var(--mist); margin-top: 0.1rem; }
+
+.persona-bar { flex-shrink: 0; display: flex; align-items: center; gap: 0.5rem; padding: 0.65rem 20px; border-bottom: 1px solid rgba(0,200,224,0.08); background: rgba(4,15,30,0.7); flex-wrap: wrap; }
+.persona-label { font-size: 0.7rem; color: var(--mist); letter-spacing: 0.06em; text-transform: uppercase; margin-right: 0.2rem; }
+.persona-tab { padding: 0.35rem 0.85rem; border-radius: 20px; border: 1px solid var(--reef); background: transparent; color: var(--mist); font-size: 0.78rem; font-weight: 500; cursor: pointer; transition: all 0.2s; font-family: 'Inter', sans-serif; white-space: nowrap; }
+.persona-tab:hover { border-color: var(--current-dim); color: var(--foam); background: rgba(0,200,224,0.06); }
+.persona-tab.active { background: rgba(0,200,224,0.15); border-color: var(--current); color: var(--current); font-weight: 600; box-shadow: 0 0 10px rgba(0,200,224,0.2); }
+
+.welcome-card { margin: 16px 0; background: rgba(7,22,40,0.85); border: 1px solid rgba(0,200,224,0.15); border-radius: 14px; padding: 1.25rem 1.4rem; backdrop-filter: blur(8px); flex-shrink: 0; box-shadow: 0 4px 32px rgba(0,0,0,0.4); }
+.welcome-card h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; font-weight: 600; color: var(--current); margin-bottom: 0.4rem; }
+.welcome-card > p { font-size: 0.82rem; color: var(--mist); margin-bottom: 1rem; }
+.tag-label { font-size: 0.68rem; color: var(--mist); letter-spacing: 0.06em; text-transform: uppercase; margin: 0.2rem 0 0.4rem; }
+.species-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
+.species-tag { background: var(--kelp); color: var(--kelp-fg); border-radius: 20px; padding: 0.22rem 0.75rem; font-size: 0.72rem; font-weight: 500; border: 1px solid rgba(45,232,154,0.2); }
+.layer-tag { background: rgba(0,200,224,0.08); color: var(--current); border-radius: 20px; padding: 0.22rem 0.75rem; font-size: 0.72rem; font-weight: 500; border: 1px solid rgba(0,200,224,0.25); }
+.suggested-qs { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.45rem; margin-top: 0.3rem; }
+.suggested-qs button { background: rgba(10,31,56,0.6); border: 1px solid var(--reef); border-radius: 8px; padding: 0.6rem 0.9rem; color: var(--foam); font-size: 0.8rem; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; font-family: 'Inter', sans-serif; line-height: 1.4; }
+.suggested-qs button:hover { border-color: var(--current-dim); background: rgba(0,200,224,0.05); color: var(--current); }
+.fineprint { font-size: 0.7rem; color: var(--mist); margin-top: 0.9rem; }
+
+.chat-scroll { flex: 1; overflow-y: auto; padding: 14px 20px; display: flex; flex-direction: column; gap: 14px; scrollbar-width: thin; scrollbar-color: var(--reef) transparent; }
+.chat-scroll::-webkit-scrollbar { width: 4px; }
+.chat-scroll::-webkit-scrollbar-thumb { background: var(--reef); border-radius: 4px; }
+.msg-wrap { display: flex; }
+.msg-wrap.user { justify-content: flex-end; }
+.bubble { max-width: 82%; padding: 0.8rem 1.05rem; border-radius: 14px; font-size: 0.92rem; line-height: 1.7; }
+.bubble p + p { margin-top: 0.75rem; }
+.msg-wrap.user .bubble { background: linear-gradient(135deg, #006a80, #004f70); color: #d4f4fa; border-radius: 14px 14px 3px 14px; border: 1px solid rgba(0,200,224,0.3); }
+.msg-wrap.agent .bubble { max-width: min(92%, 46rem); background: rgba(7,22,40,0.9); border: 1px solid rgba(0,200,224,0.12); border-radius: 14px 14px 14px 3px; color: var(--foam); }
+.who { display: flex; align-items: center; gap: 0.4rem; font-family: 'Space Grotesk', sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--current); margin-bottom: 0.4rem; }
+.who::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: conic-gradient(from 180deg, #00c8e0, #0077b6, #023e8a, #00c8e0); box-shadow: 0 0 6px rgba(0,200,224,0.6); }
+
+.typing-wrap { display: flex; align-items: center; gap: 5px; padding: 12px 14px; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--current); animation: pulse 1.3s ease-in-out infinite; box-shadow: 0 0 6px rgba(0,200,224,0.6); }
+.dot:nth-child(2) { animation-delay: 0.22s; }
+.dot:nth-child(3) { animation-delay: 0.44s; }
+@keyframes pulse { 0%, 80%, 100% { transform: scale(0.5); opacity: 0.3; } 40% { transform: scale(1); opacity: 1; } }
+
+.error-msg { background: var(--warn-bg); border: 1px solid rgba(224,80,32,0.4); border-radius: 10px; padding: 0.65rem 1rem; font-size: 0.85rem; color: #f4a07a; max-width: min(92%, 46rem); }
+
+.input-bar { flex-shrink: 0; border-top: 1px solid rgba(0,200,224,0.1); padding: 12px 20px; display: flex; gap: 0.65rem; align-items: flex-end; background: rgba(2,8,16,0.85); backdrop-filter: blur(12px); }
+.input-bar textarea { flex: 1; min-width: 0; background: rgba(10,31,56,0.8); border: 1px solid rgba(0,200,224,0.2); border-radius: 12px; padding: 0.7rem 1rem; color: var(--foam); font-family: 'Inter', sans-serif; font-size: 0.9rem; resize: none; min-height: 46px; max-height: 120px; outline: none; transition: border-color 0.2s, box-shadow 0.2s; line-height: 1.5; }
+.input-bar textarea:focus { border-color: var(--current); box-shadow: 0 0 0 3px rgba(0,200,224,0.1); }
+.input-bar textarea::placeholder { color: var(--mist); }
+.send-btn { background: linear-gradient(135deg, #00b4c8, #0077a0); border: none; border-radius: 12px; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; font-size: 1.1rem; box-shadow: 0 0 16px rgba(0,200,224,0.3); transition: box-shadow 0.15s; }
+.send-btn:hover { box-shadow: 0 0 24px rgba(0,200,224,0.5); }
+.send-btn:disabled { opacity: 0.35; cursor: not-allowed; box-shadow: none; }
+
+.status-bar { flex-shrink: 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.2rem 1rem; background: rgba(2,8,16,0.9); padding: 0.35rem 20px; font-size: 0.68rem; color: var(--mist); border-top: 1px solid var(--reef); letter-spacing: 0.03em; }
+.status-bar .ok { color: var(--kelp-fg); }
+.status-bar .err { color: #f4a07a; }
+.status-bar a { color: var(--current); text-decoration: none; }
+.status-bar a:hover { text-decoration: underline; }
+
+@media (max-width: 600px) {
+  .header { padding: 0.7rem 14px; gap: 0.75rem; }
+  .logo-orb { width: 40px; height: 40px; }
+  .atlas-full { display: none; }
+  .persona-bar { padding: 0.55rem 14px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .persona-bar::-webkit-scrollbar { display: none; }
+  .chat-scroll { padding: 12px 14px; }
+  .bubble, .msg-wrap.agent .bubble { max-width: 94%; }
+  .input-bar { padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); }
+  .input-bar textarea { font-size: 16px; }
+  .status-bar { padding: 0.35rem 14px calc(0.35rem + env(safe-area-inset-bottom)); }
+}
+</style>
+</head>
+<body>
+<div id="app">
+
+  <div class="header">
+    <div class="logo-orb">
+      <svg width="36" height="36" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="mantaBody" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#d9f9ff"/>
+            <stop offset="0.55" stop-color="#5ee1f2"/>
+            <stop offset="1" stop-color="#00a9c4"/>
+          </linearGradient>
+        </defs>
+        <path d="M24 33 C24.5 37.5 23.6 41 24.2 45.5" stroke="#5ee1f2" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M24 9 C19 10 10 13 2.5 20.5 C8.5 19.5 14 22 18.5 26.5 C20.8 28.8 22.4 31 24 34 C25.6 31 27.2 28.8 29.5 26.5 C34 22 39.5 19.5 45.5 20.5 C38 13 29 10 24 9 Z" fill="url(#mantaBody)"/>
+        <path d="M21.4 10.4 C19.6 7.8 20.1 5.3 22.5 4.5 C22.3 6.3 22.7 8.2 23.7 9.7 Z" fill="#b8f1fa"/>
+        <path d="M26.6 10.4 C28.4 7.8 27.9 5.3 25.5 4.5 C25.7 6.3 25.3 8.2 24.3 9.7 Z" fill="#b8f1fa"/>
+        <circle cx="20.2" cy="13.4" r="0.9" fill="#041a30"/>
+        <circle cx="27.8" cy="13.4" r="0.9" fill="#041a30"/>
+        <path d="M24 14 L24 30" stroke="#041a30" stroke-opacity="0.16" stroke-width="1"/>
+        <circle cx="18" cy="21.3" r="0.8" fill="#041a30" fill-opacity="0.22"/>
+        <circle cx="30" cy="21.3" r="0.8" fill="#041a30" fill-opacity="0.22"/>
+        <circle cx="14" cy="19.2" r="0.6" fill="#041a30" fill-opacity="0.2"/>
+        <circle cx="34" cy="19.2" r="0.6" fill="#041a30" fill-opacity="0.2"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <h1>ATLAS <span class="atlas-full">— Animal Tracking &amp; Lifecycle Analysis System</span></h1>
+      <p>Marine Intelligence Platform · 69,776 observations · 116 tracked animals</p>
+    </div>
+  </div>
+
+  <div class="persona-bar" role="group" aria-label="Answer style">
+    <span class="persona-label">Answer style</span>
+    <button class="persona-tab active" data-p="journalist" onclick="setPersona(this)">🗞 Journalist</button>
+    <button class="persona-tab" data-p="researcher" onclick="setPersona(this)">🔬 Researcher</button>
+    <button class="persona-tab" data-p="conservationist" onclick="setPersona(this)">🌿 Conservationist</button>
+    <button class="persona-tab" data-p="public" onclick="setPersona(this)">💬 Public</button>
+  </div>
+
+  <div class="chat-scroll" id="chatScroll" role="log" aria-live="polite">
+    <div class="welcome-card" id="welcomeCard">
+      <h2>Ask Ray anything about marine life and ocean conditions</h2>
+      <p>Four tracked species across the Indian, Pacific and Atlantic oceans · Southern Ocean temperature · 33 years of NOAA sea surface temperature data</p>
+      <div class="tag-label">Tracked species</div>
+      <div class="species-tags">
+        <span class="species-tag">🐢 Green Turtle · 55,411 obs</span>
+        <span class="species-tag">🐳 Sperm Whale · 7,759 obs</span>
+        <span class="species-tag">🦈 Whale Shark · 3,382 obs</span>
+        <span class="species-tag">🐟 Reef Manta Ray · 3,224 obs</span>
+      </div>
+      <div class="tag-label">Ocean data layers</div>
+      <div class="species-tags">
+        <span class="layer-tag">🌡 Sea surface temperature</span>
+        <span class="layer-tag">🌊 El Niño &amp; La Niña (ENSO)</span>
+        <span class="layer-tag">🪸 Coral bleaching</span>
+        <span class="layer-tag">🧊 Southern Ocean</span>
+        <span class="layer-tag">🎣 Fishing activity</span>
+        <span class="layer-tag">🧪 Microplastics</span>
+      </div>
+      <div class="tag-label">Try asking</div>
+      <div class="suggested-qs">
+        <button onclick="quickAsk(this.textContent)">Which of the four species are endangered, and why?</button>
+        <button onclick="quickAsk(this.textContent)">Which years had the strongest El Niño in ATLAS's record?</button>
+        <button onclick="quickAsk(this.textContent)">How has the Southern Ocean changed since 1999?</button>
+        <button onclick="quickAsk(this.textContent)">What kind of fishing happens around the Great Barrier Reef?</button>
+        <button onclick="quickAsk(this.textContent)">What does ATLAS show about coral bleaching in 2024?</button>
+        <button onclick="quickAsk(this.textContent)">What is the most surprising finding in this dataset?</button>
+      </div>
+      <p class="fineprint">Ray is an AI agent and can make mistakes. Her answers come from a summary of the ATLAS data, so please check any figure you plan to rely on.</p>
+    </div>
+  </div>
+
+  <div class="input-bar">
+    <textarea id="msgInput" placeholder="Ask Ray about marine life and ocean conditions…" rows="1" aria-label="Your question"
+      onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMsg();}"
+      oninput="autoResize(this)"></textarea>
+    <button class="send-btn" id="sendBtn" onclick="sendMsg()" aria-label="Send">➤</button>
+  </div>
+
+  <div class="status-bar">
+    <span id="statusText">Connecting to ATLAS…</span>
+    <span>Fishing data: <a href="https://globalfishingwatch.org" target="_blank" rel="noopener">Powered by Global Fishing Watch</a></span>
+  </div>
+
+</div>
+
+<!-- ANALYTICS: paste the GoatCounter or Cloudflare Web Analytics script line here (one line), then save. -->
+
+<script>
+let persona = 'journalist', busy = false;
+
+async function ping() {
+  const el = document.getElementById('statusText');
+  try {
+    const r = await fetch('/api/health');
+    el.innerHTML = r.ok
+      ? 'ATLAS · <span class="ok">● Live</span> · Ray is an AI and can make mistakes'
+      : '<span class="err">● Server offline</span> — please try again shortly';
+  } catch(e) {
+    el.innerHTML = '<span class="err">● Server offline</span> — please try again shortly';
+  }
+}
+ping(); setInterval(ping, 10000);
+
+function setPersona(btn) {
+  document.querySelectorAll('.persona-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active'); persona = btn.dataset.p;
+}
+
+function autoResize(el) { el.style.height = 'auto'; el.style.height = Math.min(el.scrollHeight, 120) + 'px'; }
+
+function formatText(text) {
+  const esc = String(text)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g,'<em>$1</em>');
+  return esc.split(/\n{2,}/)
+    .map(p => p.trim()).filter(Boolean)
+    .map(p => '<p>' + p.replace(/\n/g,'<br>') + '</p>').join('');
+}
+
+function appendMsg(role, text) {
+  const wrap = document.createElement('div'); wrap.className = 'msg-wrap ' + role;
+  const bubble = document.createElement('div'); bubble.className = 'bubble';
+  bubble.innerHTML = (role === 'agent' ? '<div class="who">Ray</div>' : '') + formatText(text);
+  wrap.appendChild(bubble);
+  document.getElementById('chatScroll').appendChild(wrap);
+  document.getElementById('chatScroll').scrollTop = 99999;
+}
+
+function showTyping() {
+  const wrap = document.createElement('div'); wrap.className = 'msg-wrap agent'; wrap.id = 'typingWrap';
+  wrap.innerHTML = '<div class="bubble"><div class="typing-wrap"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>';
+  document.getElementById('chatScroll').appendChild(wrap);
+  document.getElementById('chatScroll').scrollTop = 99999;
+}
+
+function removeTyping() { const t = document.getElementById('typingWrap'); if (t) t.remove(); }
+
+function showError(msg) {
+  removeTyping();
+  const d = document.createElement('div'); d.className = 'error-msg'; d.textContent = msg;
+  document.getElementById('chatScroll').appendChild(d);
+  document.getElementById('chatScroll').scrollTop = 99999;
+}
+
+function quickAsk(q) {
+  document.getElementById('msgInput').value = q;
+  autoResize(document.getElementById('msgInput'));
+  sendMsg();
+}
+
+async function sendMsg() {
+  if (busy) return;
+  const input = document.getElementById('msgInput');
+  const question = input.value.trim(); if (!question) return;
+  const wc = document.getElementById('welcomeCard'); if (wc) wc.style.display = 'none';
+  input.value = ''; autoResize(input); busy = true;
+  document.getElementById('sendBtn').disabled = true;
+  appendMsg('user', question); showTyping();
+  try {
+    const res = await fetch('/api/ask', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({question, persona})
+    });
+    removeTyping();
+    let data = {};
+    try { data = await res.json(); } catch(e) {}
+    if (!res.ok || data.error) showError(data.error || data.answer || 'Ray could not answer just now. Please try again.');
+    else appendMsg('agent', data.answer);
+  } catch(e) { showError('Could not reach ATLAS. (' + e.message + ')'); }
+  busy = false; document.getElementById('sendBtn').disabled = false; input.focus();
+}
+</script>
+</body>
+</html>
